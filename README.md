@@ -1,21 +1,64 @@
-# React + TypeScript + Vite + shadcn/ui
+# Auto Dashboard
 
-This is a template for a new Vite project with React, TypeScript, and shadcn/ui.
+Dashboard moderno construído com React 19, Vite, TailwindCSS e shadcn/ui.
 
-## Adding components
+## Tecnologias
 
-To add components to your app, run the following command:
+- **React 19** + **TypeScript**
+- **Vite** — build tool
+- **TailwindCSS v4** — estilização
+- **shadcn/ui** — componentes de UI
+- **React Router v7** — navegação
+- **Recharts** — gráficos interativos
+- **TanStack Table** — tabelas com sorting/filtering
+- **next-themes** — dark/light mode
+- **Sonner** — notificações toast
+- **Lucide React** — ícones
+
+## Estrutura
+
+```
+src/
+├── components/       # Componentes reutilizáveis (Sidebar, Header, Charts, Table...)
+│   └── ui/           # Primitivos shadcn/ui
+├── layouts/          # DashboardLayout (Sidebar + Header wrapper)
+├── pages/            # Dashboard, Projetos, Configurações, Ajuda
+├── routes/           # Definição de rotas
+├── hooks/            # use-mobile
+└── services/         # Camada de serviços
+```
+
+## Páginas
+
+| Rota | Página |
+|------|--------|
+| `/` | Dashboard — cards, gráfico de área, tabela de dados |
+| `/projetos` | Projetos |
+| `/configuracoes` | Configurações |
+| `/ajuda` | Ajuda |
+
+## Como rodar
 
 ```bash
-npx shadcn@latest add button
+# Instalar dependências
+bun install
+
+# Dev server (localhost:5173)
+bun dev
+
+# Build de produção
+bun build
+
+# Preview do build
+bun preview
 ```
 
-This will place the ui components in the `src/components` directory.
+## Scripts
 
-## Using components
-
-To use the components in your app, import them as follows:
-
-```tsx
-import { Button } from "@/components/ui/button"
-```
+| Comando | Descrição |
+|---------|-----------|
+| `bun dev` | Inicia servidor de desenvolvimento |
+| `bun build` | Checagem de tipos + build |
+| `bun lint` | ESLint |
+| `bun format` | Prettier em arquivos TS/TSX |
+| `bun typecheck` | Apenas checagem de tipos |
