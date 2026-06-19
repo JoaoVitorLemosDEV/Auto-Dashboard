@@ -1,0 +1,22 @@
+[
+  { "id": 1, "header": "Mercedes C200 2020 – MBZ-4521 (Blindado)", "type": "Funilaria e Pintura", "status": "Done", "target": "20", "limit": "18500", "reviewer": "Pedro Lima" },
+  { "id": 2, "header": "BMW X5 2022 – BMW-3318", "type": "Sinistro ALLIANZ", "status": "Done", "target": "18", "limit": "22000", "reviewer": "João Santos" },
+  { "id": 3, "header": "Audi A4 2021 – AUD-1192", "type": "Sinistro TOKIO MARINE", "status": "Done", "target": "16", "limit": "19500", "reviewer": "Rafael Souza" },
+  { "id": 4, "header": "Porsche Cayenne 2021 – PRS-0078", "type": "Funilaria e Pintura", "status": "Done", "target": "22", "limit": "28000", "reviewer": "Pedro Lima" },
+  { "id": 5, "header": "Land Rover Discovery 2022 – LDR-6634", "type": "Sinistro PORTO", "status": "Done", "target": "21", "limit": "24500", "reviewer": "João Santos" },
+  { "id": 6, "header": "Toyota Hilux 2023 – HIL-9921", "type": "Sinistro BRADESCO", "status": "Done", "target": "19", "limit": "17800", "reviewer": "Rafael Souza" },
+  { "id": 7, "header": "Honda Civic 2022 – HON-5547", "type": "Funilaria e Pintura", "status": "Done", "target": "14", "limit": "8900", "reviewer": "Pedro Lima" },
+  { "id": 8, "header": "Jeep Grand Cherokee 2021 – JGC-2281", "type": "Sinistro ALLIANZ", "status": "Done", "target": "20", "limit": "21000", "reviewer": "João Santos" },
+  { "id": 9, "header": "Volkswagen Amarok 2022 – AMR-7743", "type": "Funilaria e Pintura", "status": "Done", "target": "17", "limit": "15200", "reviewer": "Rafael Souza" },
+  { "id": 10, "header": "Hyundai Tucson 2023 – HYU-3398", "type": "Sinistro MAPFRE", "status": "Done", "target": "15", "limit": "13800", "reviewer": "Pedro Lima" },
+  { "id": 11, "header": "Ford Ranger 2023 – FRG-6612", "type": "Sinistro TOKIO MARINE", "status": "Done", "target": "18", "limit": "16500", "reviewer": "João Santos" },
+  { "id": 12, "header": "Chevrolet S10 2022 – S10-8845", "type": "Funilaria e Pintura", "status": "Done", "target": "16", "limit": "14200", "reviewer": "Rafael Souza" },
+  { "id": 13, "header": "Mitsubishi L200 2021 – L20-4417", "type": "Sinistro PORTO", "status": "Done", "target": "17", "limit": "15800", "reviewer": "Pedro Lima" },
+  { "id": 14, "header": "Toyota Corolla 2023 – COR-2256", "type": "Pintura", "status": "Done", "target": "6", "limit": "3200", "reviewer": "João Santos" },
+  { "id": 15, "header": "Kia Sportage 2022 – KIA-9934", "type": "Sinistro BRADESCO", "status": "Done", "target": "16", "limit": "13500", "reviewer": "Rafael Souza" },
+  { "id": 16, "header": "Volvo XC60 2021 – VLV-7723", "type": "Sinistro ALLIANZ", "status": "Done", "target": "19", "limit": "23500", "reviewer": "Pedro Lima" },
+  { "id": 17, "header": "Nissan Frontier 2023 – NFR-1165", "type": "Funilaria e Pintura", "status": "Done", "target": "15", "limit": "13200", "reviewer": "João Santos" },
+  { "id": 18, "header": "Fiat Toro 2022 – FTR-5589", "type": "Polimento Técnico", "status": "Done", "target": "3", "limit": "1400", "reviewer": "Rafael Souza" },
+  { "id": 19, "header": "Renault Duster Oroch 2023 – RDO-3312", "type": "Funilaria", "status": "Done", "target": "8", "limit": "4100", "reviewer": "Pedro Lima" },
+  { "id": 20, "header": "Peugeot 3008 2022 – P30-6678", "type": "Sinistro TOKIO MARINE", "status": "Done", "target": "17", "limit": "16200", "reviewer": "João Santos" }
+]
